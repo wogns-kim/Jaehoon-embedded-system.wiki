@@ -37,4 +37,5 @@
 개별 프로젝트 - [6주차](https://github.com/wogns-kim/Jaehoon-embedded-system/wiki/%EA%B0%9C%EB%B3%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%E2%80%906%EC%A3%BC%EC%B0%A8)
 
 개별 프로젝트 - [(완)](https://github.com/wogns-kim/Jaehoon-embedded-system/wiki/%EA%B0%9C%EB%B3%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%E2%80%90(%EC%99%84))
+
 개별 프로젝트 - [최종 결과 발표](https://github.com/wogns-kim/Jaehoon-embedded-system/wiki/%EC%B5%9C%EC%A2%85-%EA%B2%B0%EA%B3%BC-%EB%B0%9C%ED%91%9C)
